@@ -7,6 +7,8 @@ Urađeno za ovaj zadatak:
 
 Planirano za sledeći zadatak:
 
+- Dijagrami Aktivnosti
+
 ***
 
 **Dimitrije Petrović, 10/2024**
