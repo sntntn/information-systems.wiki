@@ -11,7 +11,7 @@ Planirano za sledeći zadatak:
 
 ***
 
-**Dimitrije Petrović, 10/2024**
+**Dimitrije Petrović, 1032/2024**
 
 Urađeno za ovaj zadatak:
 - Osmišljen dijagram slučajeva upotrebe
@@ -23,7 +23,7 @@ Planirano za sledeći zadatak:
 
 ***
 
-**Dimitrije Vranić, 10/2024**
+**Dimitrije Vranić, 1046/2024**
 
 Urađeno za ovaj zadatak:
 - Napisana specifikacija slučaja upotrebe "Upravljanje rezervacijama grupnih treninga"
@@ -33,7 +33,7 @@ Planirano za sledeći zadatak:
 
 ***
 
-**Petar Magenhajm, 10/2024**
+**Petar Magenhajm, 1126/2025**
 
 Urađeno za ovaj zadatak:
 - Napisana specifikacija slučaja upotrebe "Treniranje po video snimcima"
