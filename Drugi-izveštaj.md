@@ -26,6 +26,9 @@ Planirano za sledeći zadatak:
 
 Urađeno za ovaj zadatak:
 
+- BPMN dijagram - Rezervisanje individualnog treninga
+- BPMN dijagram - Rezervisanje grupnog treninga
+
 Planirano za sledeći zadatak:
 
 - Dijagram klasa podataka
