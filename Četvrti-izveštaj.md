@@ -2,8 +2,11 @@
 
 Urađeno za ovaj zadatak:
 
+- UI
 
 Planirano za sledeći zadatak:
+
+- Demo videi
 
 ***
 
@@ -11,6 +14,7 @@ Planirano za sledeći zadatak:
 
 Urađeno za ovaj zadatak:
 
+- UI
 
 Planirano za sledeći zadatak:
 
@@ -20,6 +24,7 @@ Planirano za sledeći zadatak:
 
 Urađeno za ovaj zadatak:
 
+- UI
 
 Planirano za sledeći zadatak:
 
@@ -29,6 +34,7 @@ Planirano za sledeći zadatak:
 
 Urađeno za ovaj zadatak:
 
+- UI
 
 Planirano za sledeći zadatak:
 
