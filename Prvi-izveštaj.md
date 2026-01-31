@@ -21,6 +21,8 @@ Urađeno za ovaj zadatak:
 
 Planirano za sledeći zadatak:
 
+- Dijagrami Sekvenci
+
 ***
 
 **Dimitrije Vranić, 1046/2024**
@@ -31,6 +33,8 @@ Urađeno za ovaj zadatak:
 
 Planirano za sledeći zadatak:
 
+- BPMN dijagrami
+
 ***
 
 **Petar Magenhajm, 1126/2025**
@@ -39,7 +43,8 @@ Urađeno za ovaj zadatak:
 - Napisana specifikacija slučaja upotrebe "Treniranje po video snimcima"
 - Napisana specifikacija slučaja upotrebe "Upravljanje video treninzima"
 
-
 Planirano za sledeći zadatak:
+
+- Dijagrami Stanja
 
 ***
