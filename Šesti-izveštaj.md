@@ -2,8 +2,7 @@
 
 Urađeno za ovaj zadatak:
 
-
-Planirano za sledeći zadatak:
+- Sređivanje finalnog dokumenta
 
 ***
 
@@ -11,8 +10,7 @@ Planirano za sledeći zadatak:
 
 Urađeno za ovaj zadatak:
 
-
-Planirano za sledeći zadatak:
+- Sređivanje finalnog dokumenta
 
 ***
 
@@ -20,8 +18,7 @@ Planirano za sledeći zadatak:
 
 Urađeno za ovaj zadatak:
 
-
-Planirano za sledeći zadatak:
+- Sređivanje finalnog dokumenta
 
 ***
 
@@ -29,7 +26,6 @@ Planirano za sledeći zadatak:
 
 Urađeno za ovaj zadatak:
 
-
-Planirano za sledeći zadatak:
+- Sređivanje finalnog dokumenta
 
 ***
