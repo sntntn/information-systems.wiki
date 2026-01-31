@@ -2,8 +2,11 @@
 
 Urađeno za ovaj zadatak:
 
+- Opisana arhitektura sistema uz prateći dijagram 
 
 Planirano za sledeći zadatak:
+
+- UI
 
 ***
 
@@ -11,8 +14,12 @@ Planirano za sledeći zadatak:
 
 Urađeno za ovaj zadatak:
 
+- Opisana arhitektura sistema uz prateći dijagram
+- Dorađivanje finalnog dokumenta
 
 Planirano za sledeći zadatak:
+
+- UI
 
 ***
 
@@ -20,8 +27,11 @@ Planirano za sledeći zadatak:
 
 Urađeno za ovaj zadatak:
 
+- Opisana arhitektura sistema uz prateći dijagram
 
 Planirano za sledeći zadatak:
+
+- UI
 
 ***
 
@@ -29,7 +39,11 @@ Planirano za sledeći zadatak:
 
 Urađeno za ovaj zadatak:
 
+- Opisana arhitektura sistema uz prateći dijagram
+- Dorađivanje finalnog dokumenta
 
 Planirano za sledeći zadatak:
+
+- UI
 
 ***
