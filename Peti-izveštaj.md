@@ -3,10 +3,12 @@
 Urađeno za ovaj zadatak:
 
 - UI
+- Demo videi
 
 Planirano za sledeći zadatak:
 
-- Demo videi
+- Sređivanje finalnog dokumenta
+
 
 ***
 
@@ -15,10 +17,13 @@ Planirano za sledeći zadatak:
 Urađeno za ovaj zadatak:
 
 - UI
+- Demo videi
 
 Planirano za sledeći zadatak:
 
 - Demo videi
+- Sređivanje finalnog dokumenta
+
 
 ***
 
@@ -27,10 +32,12 @@ Planirano za sledeći zadatak:
 Urađeno za ovaj zadatak:
 
 - UI
+- Demo videi
 
 Planirano za sledeći zadatak:
 
 - Demo videi
+- Sređivanje finalnog dokumenta
 
 ***
 
@@ -39,9 +46,10 @@ Planirano za sledeći zadatak:
 Urađeno za ovaj zadatak:
 
 - UI
+- Demo videi
 
 Planirano za sledeći zadatak:
 
-- Demo videi
+- Sređivanje finalnog dokumenta
 
 ***
