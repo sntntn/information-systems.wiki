@@ -21,7 +21,6 @@ Urađeno za ovaj zadatak:
 
 Planirano za sledeći zadatak:
 
-- Demo videi
 - Sređivanje finalnog dokumenta
 
 
@@ -36,7 +35,6 @@ Urađeno za ovaj zadatak:
 
 Planirano za sledeći zadatak:
 
-- Demo videi
 - Sređivanje finalnog dokumenta
 
 ***
