@@ -2,7 +2,7 @@
 
 Urađeno za ovaj zadatak:
 
-- Sređivanje finalnog dokumenta (nije još za čitanje, ima urgentnih promena😅)
+- Sređivanje finalnog dokumenta 
 
 ***
 
